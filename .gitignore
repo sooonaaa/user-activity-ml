@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.venv-legacy/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated ML models
+*.joblib
+*.sav
+*.pkl
+*.pickle
+
+# Secrets
+.env
+.env.*
+
+# Local backups
+global-packages-backup.txt
+
+# OS files
+.DS_Store
+Thumbs.db
